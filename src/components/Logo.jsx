@@ -2,10 +2,10 @@ function Logo() {
     // A marca fica isolada para ser reutilizada ou alterada sem mexer no Header.
     return (
         <div className="logo">
-            <span className="logo-orbita">React</span>
+            <span className="logo-orbita">Minions</span>
             <div>
-                <strong>Primeiro Site</strong>
-                <small>componentes e CSS</small>
+                <strong>Feijões</strong>
+                <small>Vilões Amarelos  </small>
             </div>
         </div>
     )

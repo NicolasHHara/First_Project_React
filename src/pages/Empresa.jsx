@@ -5,8 +5,8 @@ function Empresa() {
     return (
         <Container>
             <SecaoTexto
-                titulo="Sobre a empresa"
-                texto="Esta página representa uma área institucional. Ela mostra como reutilizar componentes para manter o mesmo padrão visual em diferentes telas."
+                titulo="Sobre"
+                texto="Criaturas amarelas e milenares, os Minions existem desde o início dos tempos com um único propósito evolutivo: encontrar e servir o mestre mais malvado e ambicioso disponível no planeta. Com um visual icônico composto por corpos cilíndricos, macacões de jeans e óculos de proteção industrial, eles compensam sua natureza extremamente atrapalhada com uma lealdade inabalável e uma genialidade surpreendente para construir tecnologias avançadas. Comunicando-se através de um idioma hilário que mistura dialetos reais com nomes de comidas, essas criaturinhas cruzaram a história da humanidade deixando um rastro de caos inocente, destruindo acidentalmente os planos de chefes como o T-Rex, Drácula e Napoleão, até finalmente encontrarem seu líder definitivo em Gru."
             />
         </Container>
     )

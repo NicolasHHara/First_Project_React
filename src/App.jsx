@@ -24,14 +24,13 @@ function App() {
   return (
     <>
       <Header paginaAtiva={paginaAtiva} aoMudarPagina={setPaginaAtiva} />
-
       <main className="conteudo-principal">
-      {renderizarPagina()}
-    </main >
+        {renderizarPagina()}
+      </main >
 
       <Footer />
- </>
- )
+    </>
+  )
 }
 
 export default App

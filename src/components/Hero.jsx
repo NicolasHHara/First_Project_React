@@ -5,21 +5,20 @@ function Hero() {
     return (
         <section className="hero">
             <div className="hero-conteudo">
-                <span className="etiqueta">Projeto guiado em React</span>
-                <h1>Construa seu primeiro site com componentes</h1>
+                <span className="etiqueta">Minions</span>
+                <h1>A Jornada Amarela dos Minions</h1>
                 <p>
-                    Aprenda a montar uma interface com Header, Menu, Hero, Galeria,
-                    páginas e Footer usando React, JavaScript e CSS.
+                    Pequenas criaturas amarelas que vivem para servir ao maior vilão da história, mas que quase sempre estragam tudo com sua própria atrapalhação.
                 </p>
                 <Botao texto="Começar agora" />
             </div>
 
             <div className="painel-projeto" aria-label="Resumo do projeto">
-                <strong>Componentes do site</strong>
-                <span>Header</span>
-                <span>Hero</span>
-                <span>Galeria</span>
-                <span>Footer</span>
+                <strong>Principais</strong>
+                <span>Kevin</span>
+                <span>Stuart</span>
+                <span>Bob</span>
+                <span>Dave</span>
             </div>
         </section>
     )

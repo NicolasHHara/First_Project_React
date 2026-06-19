@@ -4,27 +4,27 @@ function Galeria() {
     // Cada objeto do array representa um card que aparecerá na tela.
     const fotos = [
         {
-            imagem: '/imagens/foto1.jpg',
-            titulo: 'Interface moderna',
-            descricao: 'Layout inicial com destaque visual e navegação clara.',
+            imagem: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSmG4H1SZrybDRS29Pp6WW53_Kr47GKxMgcUW0OQo_qPQkOMlN1MknQTQ&s=10',
+            titulo: 'Dava Jones',
+           
         },
         {
-            imagem: '/imagens/foto2.jpg',
-            titulo: 'Componentes reutilizáveis',
-            descricao: 'Peças pequenas que podem ser combinadas em páginas.',
+            imagem: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAjCV0AP-zPQugFd2jcR_W4npNY-0hGrShiOQUmhhJD3EuV7meNnQWg5cS&s=10',
+            titulo: 'Grupo de Minions.',
+            
         },
         {
-            imagem: '/imagens/foto3.jpg',
-            titulo: 'Galeria responsiva',
-            descricao: 'Cards organizados para apresentar imagens e informações.',
+            imagem: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPe5qE8nr7LhOUJX4oC7UbabjWIlrbw-Irb67Jxe_yWRzeKjp6zSZLVWM&s=10',
+            titulo: 'Minion de Terno.',
+          
         },
     ]
 
     return (
         <section className="galeria">
             <div className="titulo-secao">
-                <span>Galeria</span>
-                <h2>Resultado visual da Home</h2>
+                <span>Minions</span>
+                <h2>Bananaaaa!</h2>
             </div>
 
             <div className="grade-fotos">
